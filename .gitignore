@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+
+# Not uploaded (user, 2026-12-08): the tests, and 00 (it makes the data, not the results)
+tests/
+00_prepare_data.py
+
+# Maps and products are on /media/pablo/cmb_ssd, never here
+*.fits
+*.npy
+*.npz
